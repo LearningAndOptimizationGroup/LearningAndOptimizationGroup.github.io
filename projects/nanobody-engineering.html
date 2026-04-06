@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nanobody Engineering Project | LOG</title>
+  <meta
+    name="description"
+    content="Project page for AI-driven multi-objective nanobody engineering in the Learning, Optimization, and Generalization Group."
+  >
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body data-page="projects">
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="../index.html">
+        <img class="brand__logo" src="../assets/images/logo-wordmark-v4.svg" alt="LOG logo">
+        <span class="brand__text">
+          <strong>Learning, Optimization, and Generalization Group</strong>
+          <span>Rochester Institute of Technology</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        Menu
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="../index.html">Home</a>
+        <a href="../research.html">Research</a>
+        <a href="../projects.html">Projects</a>
+        <a href="../people.html">People</a>
+        <a href="../publications.html">Publications</a>
+        <a href="../contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <p class="eyebrow">Featured project</p>
+        <h1>AI for Multi-Objective Nanobody Engineering</h1>
+        <p>
+          This project combines machine learning, optimization, and biological design to improve
+          the early-stage engineering of nanobody therapeutics.
+        </p>
+      </section>
+
+      <section class="section">
+        <div class="layout-two">
+          <div class="prose">
+            <p>
+              Nanobody design is fundamentally multi-objective. Strong therapeutic candidates must
+              satisfy several competing properties, including affinity, specificity, stability, and
+              solubility. Improving one attribute can harm another, making the design process slow
+              and experimentally expensive.
+            </p>
+            <p>
+              Our project addresses this challenge by developing multi-objective learning models
+              that predict multiple developability attributes from sequence and by building an
+              iterative system that connects model-guided candidate generation with wet-lab
+              validation.
+            </p>
+          </div>
+          <div class="project-entry__panel">
+            <h2>Project goals</h2>
+            <ul class="meta-list">
+              <li>Model trade-offs among multiple sequence-level attributes</li>
+              <li>Curate a large benchmark dataset for nanobody engineering</li>
+              <li>Generate selective high-value candidates</li>
+              <li>Refine the model with experimental feedback</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tinted">
+        <div class="section-heading">
+          <p class="eyebrow">Specific aims</p>
+          <h2>Two-part roadmap</h2>
+        </div>
+        <div class="card-grid card-grid--two">
+          <article class="card">
+            <h3>Aim 1</h3>
+            <p>
+              Develop a multi-objective model for simultaneous prediction of multiple
+              developability attributes from nanobody sequences.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Aim 2</h3>
+            <p>
+              Create an end-to-end engineering system with a co-evolution loop between deep
+              learning models and wet-lab experiments.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Why it fits LOG</p>
+          <h2>A group project at the intersection of learning, optimization, and generalization</h2>
+        </div>
+        <div class="card-grid card-grid--three">
+          <article class="card">
+            <h3>Learning</h3>
+            <p>Build sequence-to-attribute models that learn from sparse and heterogeneous data.</p>
+          </article>
+          <article class="card">
+            <h3>Optimization</h3>
+            <p>Balance multiple competing objectives in candidate selection and model training.</p>
+          </article>
+          <article class="card">
+            <h3>Generalization</h3>
+            <p>Identify models that can transfer to unexplored mutation spaces and future experiments.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <a class="button button--ghost" href="../projects.html">Back to all projects</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Learning, Optimization, and Generalization Group</strong>
+        <p>Rochester Institute of Technology</p>
+      </div>
+      <div>
+        <p><a href="../contact.html">Contact</a></p>
+        <p>Updated <span id="year"></span></p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research | LOG</title>
+  <meta
+    name="description"
+    content="Research directions of the Learning, Optimization, and Generalization Group at RIT."
+  >
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-page="research">
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <img class="brand__logo" src="assets/images/logo-wordmark-v4.svg" alt="LOG logo">
+        <span class="brand__text">
+          <strong>Learning, Optimization, and Generalization Group</strong>
+          <span>Rochester Institute of Technology</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        Menu
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="research.html">Research</a>
+        <a href="projects.html">Projects</a>
+        <a href="people.html">People</a>
+        <a href="publications.html">Publications</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <p class="eyebrow">Research</p>
+        <h1>Research directions in learning, optimization, and generalization</h1>
+        <p>
+          LOG studies machine learning from both theoretical and systems perspectives, with a
+          focus on algorithms that remain effective under practical constraints.
+        </p>
+      </section>
+
+      <section class="section">
+        <div class="card-grid card-grid--two">
+          <article class="card">
+            <h3>Distributed and Federated Learning</h3>
+            <p>
+              We seek fundamental understanding of how communication constraints, partial
+              participation, system heterogeneity, and privacy affect optimization and
+              generalization in distributed learning systems.
+            </p>
+            <ul>
+              <li>Communication-efficient training</li>
+              <li>Server-assisted federated learning</li>
+              <li>Partial client participation</li>
+              <li>Scalable decentralized optimization</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Optimization Under Variability</h3>
+            <p>
+              Many modern learning settings are stochastic, non-IID, multi-agent, or
+              multi-objective. We design algorithms that cope with these challenges while offering
+              rigorous performance guarantees.
+            </p>
+            <ul>
+              <li>Stochastic optimization</li>
+              <li>Multi-objective optimization</li>
+              <li>Min-max and game-theoretic learning</li>
+              <li>Convergence theory and complexity</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Robust and Reliable Learning</h3>
+            <p>
+              We investigate how learning algorithms respond to heavy-tailed noise, adversarial
+              behavior, and unreliable system components, then build methods that remain stable.
+            </p>
+            <ul>
+              <li>Byzantine-robust learning</li>
+              <li>Heavy-tailed noise</li>
+              <li>Adversarial settings</li>
+              <li>Trustworthy distributed learning</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>AI for Scientific Discovery</h3>
+            <p>
+              We apply learning and optimization tools to scientific design tasks where multiple
+              goals must be balanced, data can be sparse, and experimentation remains essential.
+            </p>
+            <ul>
+              <li>Multi-objective biological design</li>
+              <li>Model-guided experimentation</li>
+              <li>Generalization across design spaces</li>
+              <li>Open-source scientific ML systems</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--tinted">
+        <div class="section-heading">
+          <p class="eyebrow">Research philosophy</p>
+          <h2>What we aim to contribute</h2>
+        </div>
+        <div class="prose">
+          <p>
+            Our research combines theory, algorithms, and application-driven motivation. We care
+            about methods that do more than work in idealized conditions. We want them to remain
+            effective when data are non-IID, communication is limited, objectives conflict, or
+            experimental feedback is delayed and expensive.
+          </p>
+          <p>
+            This perspective motivates work that bridges optimization, machine learning systems,
+            and scientific applications. Across all of these areas, we emphasize principled design,
+            careful evaluation, and broad practical value.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Selected links</p>
+          <h2>Connect research to outputs</h2>
+        </div>
+        <div class="card-grid card-grid--three">
+          <a class="card card--link" href="projects.html">
+            <h3>Projects</h3>
+            <p>See current efforts, including our nanobody engineering project.</p>
+          </a>
+          <a class="card card--link" href="publications.html">
+            <h3>Publications</h3>
+            <p>Browse conference papers and recent results from the group.</p>
+          </a>
+          <a class="card card--link" href="people.html">
+            <h3>People</h3>
+            <p>Meet the principal investigator and future members of LOG.</p>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Learning, Optimization, and Generalization Group</strong>
+        <p>Rochester Institute of Technology</p>
+      </div>
+      <div>
+        <p><a href="contact.html">Contact</a></p>
+        <p>Updated <span id="year"></span></p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

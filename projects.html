@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | LOG</title>
+  <meta
+    name="description"
+    content="Current research projects from the Learning, Optimization, and Generalization Group."
+  >
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-page="projects">
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <img class="brand__logo" src="assets/images/logo-wordmark-v4.svg" alt="LOG logo">
+        <span class="brand__text">
+          <strong>Learning, Optimization, and Generalization Group</strong>
+          <span>Rochester Institute of Technology</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        Menu
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="research.html">Research</a>
+        <a href="projects.html">Projects</a>
+        <a href="people.html">People</a>
+        <a href="publications.html">Publications</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <p class="eyebrow">Projects</p>
+        <h1>Current research projects</h1>
+        <p>
+          LOG is building a project portfolio around principled machine learning and
+          multi-objective scientific design. The site is structured to make it easy to add more
+          projects over time.
+        </p>
+      </section>
+
+      <section class="section">
+        <div class="project-list">
+          <article class="project-entry">
+            <div class="project-entry__copy">
+              <p class="eyebrow">Featured project</p>
+              <h2>AI for Multi-Objective Nanobody Engineering</h2>
+              <p>
+                This project develops multi-objective deep learning models and an iterative
+                engineering loop for nanobody sequence design. It focuses on simultaneous
+                prediction and optimization of competing therapeutic attributes, then uses
+                experimental results to refine the model.
+              </p>
+              <ul>
+                <li>Multi-objective prediction of affinity, specificity, stability, and solubility</li>
+                <li>Dataset curation and sequence-level trade-off analysis</li>
+                <li>Integration of model-guided design with wet-lab validation</li>
+              </ul>
+              <a class="button button--primary" href="projects/nanobody-engineering.html">Open project page</a>
+            </div>
+            <div class="project-entry__panel">
+              <h3>Keywords</h3>
+              <div class="tag-list">
+                <span>Multi-objective learning</span>
+                <span>Nanobody engineering</span>
+                <span>AI for biology</span>
+                <span>Sequence design</span>
+                <span>Pareto optimization</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-entry project-entry--placeholder">
+            <div class="project-entry__copy">
+              <p class="eyebrow">Future slot</p>
+              <h2>More projects coming soon</h2>
+              <p>
+                This placeholder keeps the layout ready for additional group projects in federated
+                learning, optimization, robustness, and AI for science.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Learning, Optimization, and Generalization Group</strong>
+        <p>Rochester Institute of Technology</p>
+      </div>
+      <div>
+        <p><a href="contact.html">Contact</a></p>
+        <p>Updated <span id="year"></span></p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
